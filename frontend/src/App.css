@@ -1,0 +1,269 @@
+/* 🌌 BACKGROUND */
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:url("./assets/library.jpg") no-repeat center center/cover;
+}
+
+/* 🌑 OVERLAY */
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+z-index:-1;
+}
+
+/* 📌 NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:linear-gradient(90deg,#4f46e5,#7c3aed);
+padding:15px 40px;
+color:white;
+}
+
+.logo{
+font-size:20px;
+font-weight:bold;
+}
+
+.nav-links{
+display:flex;
+gap:15px;
+list-style:none;
+}
+
+.nav-btn{
+padding:8px 18px;
+background:white;
+color:#4f46e5;
+border-radius:10px;
+cursor:pointer;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-btn:hover{
+background:#4f46e5;
+color:white;
+}
+
+/* 📦 CONTENT */
+.content{
+padding:30px;
+}
+
+/* 📋 FORM */
+.form-card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+margin:30px auto;
+max-width:600px;
+}
+
+.book-form{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+
+input,select,textarea{
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+font-size:14px;
+outline:none;
+}
+
+textarea{
+grid-column:span 3;
+height:70px;
+resize:none;
+}
+
+.add-btn{
+grid-column:span 3;
+padding:12px;
+background:linear-gradient(90deg,#6a85f1,#9a6df1);
+border:none;
+border-radius:10px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+/* 📊 TABLE */
+.book-container{
+padding:20px;
+}
+
+.title{
+text-align:center;
+color:white;
+margin-bottom:20px;
+}
+
+.table-box{
+width:85%;
+margin:auto;
+background:white;
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.book-table{
+width:100%;
+border-collapse:collapse;
+}
+
+.book-table th{
+background:linear-gradient(90deg,#4f46e5,#7c3aed);
+color:white;
+padding:14px;
+text-align:left;
+}
+
+.book-table td{
+padding:10px 12px;
+border-bottom:1px solid #eee;
+vertical-align:middle;
+}
+
+/* 🎯 ACTION COLUMN */
+.book-table td:last-child{
+text-align:center;
+}
+
+/* 🔘 BUTTON GROUP */
+.action-buttons{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:15px;
+}
+
+/* 🔘 COMMON BUTTON STYLE */
+.delete-btn,
+.return-btn{
+padding:8px 18px;
+border-radius:25px;
+border:none;
+cursor:pointer;
+font-size:14px;
+font-weight:500;
+min-width:110px;
+transition:0.3s;
+}
+
+/* ❌ DELETE */
+.delete-btn{
+background:#ef4444;
+color:white;
+}
+
+.delete-btn:hover{
+background:#dc2626;
+transform:scale(1.05);
+}
+
+/* ✅ RETURN */
+.return-btn{
+background:#10b981;
+color:white;
+}
+
+.return-btn:hover{
+background:#059669;
+transform:scale(1.05);
+}
+
+/* 🏷 STATUS BADGE */
+.badge{
+padding:5px 12px;
+border-radius:20px;
+font-size:12px;
+color:white;
+}
+
+.badge.ToRead{
+background:#3b82f6;
+}
+
+.badge.Reading{
+background:#f59e0b;
+}
+
+.badge.Completed{
+background:#10b981;
+}
+
+/* 📝 NOTES */
+.notes{
+max-width:200px;
+white-space:nowrap;
+overflow:hidden;
+text-overflow:ellipsis;
+}
+/* LOGO BOX STYLE */
+.logo-box{
+background:white;
+color:#4f46e5;
+padding:8px 18px;
+border-radius:12px; /* curved rectangle */
+font-weight:bold;
+font-size:18px;
+display:inline-block;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* OPTIONAL HOVER */
+.logo-box:hover{
+transform:scale(1.05);
+transition:0.3s;
+}
+.login-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.login-box{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+display:flex;
+flex-direction:column;
+gap:15px;
+width:300px;
+text-align:center;
+}
+
+.login-box input{
+padding:10px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+.login-box button{
+padding:10px;
+background:#4f46e5;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.error{
+color:red;
+}
